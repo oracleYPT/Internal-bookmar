@@ -1,0 +1,14 @@
+name = "internal-bookmark-manager"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+preview_urls = false
+[vars]
+ACCESS_TEAM_DOMAIN = "YOUR-TEAM.cloudflareaccess.com"
+ACCESS_AUD = "YOUR-APPLICATION-AUD"
+[[kv_namespaces]]
+binding = "BOOKMARKS"
+id = "YOUR-KV-NAMESPACE-ID"
+# Optional: uncomment to enable AI
+# [ai]
+# binding = "AI"
